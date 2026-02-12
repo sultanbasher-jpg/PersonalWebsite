@@ -1,0 +1,151 @@
+:root {
+    --text: #1f2937;
+    --muted: #4b5563;
+    --border: #C4A484;
+    --bg: #F5F5DC;
+    --soft: #f9fafb;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.page {
+    max-width: 860px;
+    margin: 48px auto;
+    padding: 0 22px;
+}
+
+.topnav {
+    display: flex;
+    gap: 14px;
+    padding: 14px 0 10px 0;
+}
+
+.topnav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    padding: 6px 10px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+}
+
+.topnav a:hover {
+    border-color: var(--border);
+}
+
+.topnav a.active {
+    border-color: var(--border);
+    background: var(--soft);
+}
+
+header {
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid var(--border);
+}
+
+.titleBlog {
+    margin: 0 0 10px 0;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.meta {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.subheading {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 26px 0 10px 0;
+    padding-top: 6px;
+    border-top: 1px solid var(--border);
+}
+
+.biography-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 10px auto;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.back-to-top {
+    display: inline-block;
+    margin: 0 0 22px 0;
+    font-size: 14px;
+    text-decoration: none;
+    color: var(--muted);
+}
+
+.back-to-top:hover {
+    color: var(--text);
+    border-bottom: 1px solid var(--border);
+}
+
+.reflection {
+    margin-top: 28px;
+    padding: 18px;
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: 42px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+
+/* LIGHTBOX PREVIEW */
+
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border: 4px solid #fff;
+    border-radius: 8px;
+}
+
+.lightbox:target {
+    display: flex;
+}
+
+
+
+@media (max-width: 560px) {
+    .topnav {
+        flex-wrap: wrap;
+    }
+}
